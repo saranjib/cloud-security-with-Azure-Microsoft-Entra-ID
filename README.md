@@ -58,29 +58,6 @@ The main objectives of this project are:
 ---  
 
 
-## 📁 Project Structure
-
-```text
-azure-entra-id-security/
-│
-├── terraform/
-│   ├── providers.tf
-│   ├── variables.tf
-│   ├── main.tf
-│   ├── entra.tf
-│   ├── rbac.tf
-│   └── outputs.tf
-│
-├── scripts/
-│   └── login-test.sh
-│
-├── .gitignore
-└── README.md
-```
-
----
-
-
 # 🧪 Security Testing
 
 ## Test 1 — Developer Access
