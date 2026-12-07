@@ -121,7 +121,10 @@ ACCESS DENIED
 
 ---
 
-# 👨‍💻 Author
+<div align="center">
 
-**Saranjib Kuanar**
+**If this project helped you, give the repo a ⭐. It helps more people find it.**
 
+Built with ❤️ by **Saranjib Kuanar**
+
+</div>
